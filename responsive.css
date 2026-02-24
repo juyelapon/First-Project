@@ -1,0 +1,47 @@
+@media (min-width:320px) and (max-width:575px) {
+    header {
+        padding: 22px 0;
+    }
+
+   #banner .text h1 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-left: 101px;
+    width: 465px;
+}
+
+    #banner .text {
+        margin-top: 25px;
+    }
+
+    #banner .vector {
+        display: none;
+    }
+
+    .hire {
+        font-size: 14px;
+        border-radius: 12px;
+        padding: 10px 20px;
+        margin-top: 28px;
+        margin-left: 95px;
+    }
+  .cv {
+    font-size: 14px;
+    border-radius: 12px;
+    padding: 10px 17px;
+    margin-left: 12px;
+    margin-top: 29px;
+    position: absolute;
+}
+#banner .flex {
+    flex-direction: column;
+}
+#banner .image img{
+    width: 100%;
+}
+#banner .image {
+    margin-top: 10px;
+    margin: 0 10px;
+}
+
+}

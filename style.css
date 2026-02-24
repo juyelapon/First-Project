@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins" , sans-serif;
+}
+body{
+    background: #222831;
+}
+header{
+    padding: 48px 0;
+    border: 1px solid rgba(238, 238, 238, .1);
+}
+.main_container{
+    max-width: 1248px;
+    margin: 0 auto;
+}
+header nav .nav_wrapper{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+header nav .nav_wrapper ul{
+    display: flex;
+
+}
+header nav .nav_wrapper ul li{
+    list-style: none;
+    margin-left: 48px;
+}
+header nav .nav_wrapper ul li a{
+    text-decoration: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 400;
+}
+/* BANER PART START */
+#banner .text h1{
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 96px;
+    color: #EEEEEE;
+}
+#banner .text h1 .color{
+    color: #00ADB5;
+    
+}
+#banner .text{
+    margin-top: 202px;
+    
+}
+#banner .image{
+    margin-top: 163px;
+}
+.hire{
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 24px;
+    background-color: #00ADB5;
+    padding: 10px 30px;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0,.5);
+    margin-top: 48px;
+}
+.cv{
+    background-color: rgba(57, 62, 70, .7);
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 24px;
+    padding: 10px 32px;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0,.5);
+    margin-left: 24px;
+    margin-top: 48px;
+}
+.vector{
+    position: absolute;
+    right: 1580px;
+    top: 370px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+/* BANER PART END */
+/* ......................................... ABOUT PART START ............................................ */
+#about{
+    padding-top: 135px;
+    padding-bottom: 69px;
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+    margin-bottom: 132px;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+}
+
+.textpart{
+    width: 30%;
+    color: rgba(238, 238, 238, .7);
+    font-size: 18px;
+    font-weight: mixed; 
+}
+h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+
+/* ......................................... ABOUT PART END ............................................ */
+/* ......................................... WORKS PART START ............................................ */
+#works{
+    background: url(./Projects\ Page.png) no-repeat center;
+    background-size: cover;
+    padding: 268px 0;
+}
+.txt{
+    font-size: 64px;
+    font-weight: 700;
+}
+.works{
+    color: #00ADB5;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+}
+
+/* ......................................... WORKS PART END ............................................ */
+
+/* ...................................... CONTACT PART START ............................................ */
+#contactpart{
+    padding: 258px 0;
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+}
+#contactpart .Contacttittle{
+    max-width: 600px;
+}
+.Contacttittle{
+    font-size: 64px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+.contact_wrapper{
+    display: flex;
+}
+#contactpart .contact_right form label{
+    font-size: 18px;
+    font-weight: 700;
+    color: #EEEEEE;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+#contactpart .contact_right form .input{
+    width: 288px;
+    padding: 16px 0 16px 24px;
+    background-color: rgba(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+}
+#contactpart .contact_right form textarea{
+    width: 600px;
+    height: 280px;
+    padding: 16px 0 16px 24px;
+    background-color: rgba(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+}
+#contactpart .contact_right form textarea::placeholder{
+    font-weight: 700;
+    font-size: 18px;
+    color: rgba(238, 238, 238, .5);
+}
+#contactpart .contact_right form input::placeholder{
+    font-weight: 700;
+    font-size: 18px;
+    color: rgba(238, 238, 238, .5);
+}
+.inputbtn{
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 32px;
+    margin-top: 24px;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0,.5);
+}
+/* ...................................... CONTACT PART START ............................................ */
+
+/* <!-- ---------------------------------------------------- LAST AND FINAL PART START ------------------------------------------------- --> */
+#final_part{
+    padding-top: 100px;
+    padding-bottom: 253px;
+}
+.fleex{
+    display: flex;
+    justify-content: center;
+    color: #EEEEEE;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    margin-top: 38px;
+    color: rgba(238, 238, 238, .7);
+}
+/* <!-- ---------------------------------------------------- LAST AND FINAL PART END ------------------------------------------------- --> */
